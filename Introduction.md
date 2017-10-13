@@ -1,21 +1,12 @@
-# Software Requirements Specification [EntireNews App]
-* Sif
-* Alex
-* Kushal
-* Kishan
-* Leng
-
-***
-
-## Introduction
+# Introduction
 This part of the document will provide the you with an idea of everything that is written in this WiKi. I t will include a purpose, application description, acronyms and abbreviations used in this wiki.
 
 
-### Purpose
+## Purpose
 The purpose of this document is to provide you with a detailed understanding of the "EntireNews" App for Android. It will explain how the App works, what goes on behind the scene and how it works.
 
 
-### Application description
+## Application description
 An app, that will show current and recent news from all over the world. A nice, clean and simple user interface that is easy to use. Will show user live news feed from various and trusted news sources (free API available at https://newsapi.org).
 
 The app shall include the following features -
@@ -34,7 +25,7 @@ The app should have the following features (future plan and improvements) -
 > Note: these features will be implemented if time permits.
 
 
-### Acronyms and abbreviations
+## Acronyms and abbreviations
 | Term | Meaning |
 | ------ | ------ |
 | App | Android mobile application |
@@ -47,6 +38,6 @@ The app should have the following features (future plan and improvements) -
 | NoSQL | A NoSQL database provides a mechanism for storage and retrieval of data that is modeled in means other than the tabular relations used in relational databases. |
 
 
-### Overview
+## Overview
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
