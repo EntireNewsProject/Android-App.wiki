@@ -1,11 +1,11 @@
 # Software Requirements Specification [EntireNews App]
 
 Team Members:
-* Sif (Team Leader) [_[ThunderRoid](https://github.com/ThunderRoid)_]
-* Alex              [_07alexander_]
-* Khushal           [_khushaljobanputra_]
-* Kishan            [_Kishanshah147_]
-* Leng              [_leng03_]
+* Sif (Team Leader) [_[`ThunderRoid`](https://github.com/ThunderRoid)_]
+* Alex              [_`07alexander`_]
+* Khushal           [_`khushaljobanputra`_]
+* Kishan            [_`Kishanshah147`_]
+* Leng              [_`leng03`_]
 
 ## Table of Contents
 - Introduction ----------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction)
