@@ -16,6 +16,13 @@ Team Members:
   - Overview --------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#overview)
 
 - Overall description ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description)
+  - Product Perspective ---------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description#product-perspective)
+  - Product Functions -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description#product-functions)
+  - User Characteristics ---------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description#user-characteristics)
+  - Constraints ------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description#constraints)
+  - Assumptions and dependencies -------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description#assumptions-and-dependencies)
+  
+- Specific requirements ------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements)
   - User interface ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-interface)
   - Backend ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#backend)
   - Functional requirements ----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#functional-requirements)
@@ -24,9 +31,6 @@ Team Members:
   - Performance requirement ---------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#performance-requirement)
   - Design constrains -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#design-constrains)
   - Software system attributes -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#software-system-attributes)
-
-- Specific requirements ------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements)
-
 
 - Prioritization and Release Plan --------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan)
  
