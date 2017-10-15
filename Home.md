@@ -5,28 +5,28 @@ Team Members:
 * Alex              [_07alexander_]
 * Khushal           [_khushaljobanputra_]
 * Kishan            [_Kishanshah147_]
-* Leng              [leng03]
+* Leng              [_leng03_]
 
 ## Table of Contents
-- Introduction ----------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction)
-  - Purpose ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction#purpose)
-  - Application description -----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction#application-description)
-  - Acronyms and abbreviations -----------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction#acronyms-and-abbreviations)
-  - References ------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction#references)
-  - Overview --------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Introduction#overview)
+- Introduction ----------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction)
+  - Purpose ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#purpose)
+  - Application description -----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#application-description)
+  - Acronyms and abbreviations -----------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#acronyms-and-abbreviations)
+  - References ------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#references)
+  - Overview --------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#overview)
 
-- Overall description ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Overall-description)
-  - User interface ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#user-interface)
-  - Backend ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#backend)
-  - Functional requirements ----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#functional-requirements)
-    - User Class 1 - The User -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#user-class-1---the-user)
-    - User Class 2 - Python Scraper ------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#user-class-2---python-scraper)
-  - Performance requirement ---------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#performance-requirement)
-  - Design constrains -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#design-constrains)
-  - Software system attributes -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements#software-system-attributes)
+- Overall description ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/2.-Overall-description)
+  - User interface ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-interface)
+  - Backend ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#backend)
+  - Functional requirements ----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#functional-requirements)
+    - User Class 1 - The User -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-class-1---the-user)
+    - User Class 2 - Python Scraper ------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-class-2---python-scraper)
+  - Performance requirement ---------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#performance-requirement)
+  - Design constrains -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#design-constrains)
+  - Software system attributes -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#software-system-attributes)
 
-- Specific requirements ------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Specific-requirements)
+- Specific requirements ------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements)
 
 
-- Prioritization and Release Plan --------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/5.-Prioritization-and-Release-Plan)
+- Prioritization and Release Plan --------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan)
  
