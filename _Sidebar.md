@@ -1,4 +1,4 @@
-# Table of Contents
+# Table of Contents(https://github.com/EntireNewsProject/Android-App/wiki)
 ## [ Introduction](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction)
  *  [ Purpose](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#purpose)
  *  [ Application description](https://github.com/EntireNewsProject/Android-App/wiki/1.-Introduction#application-description)
