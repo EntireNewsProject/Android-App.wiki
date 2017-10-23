@@ -24,10 +24,11 @@ Team Members:
   
 - Specific requirements ------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements)
   - User interface ---------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-interface)
-  - Backend ---------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#backend)
+  - Hardware Interfaces ---------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#hardware-interfaces)
+  - Communications Interfaces -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#communications-interfaces)
   - Functional requirements ----------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#functional-requirements)
     - User Class 1 - The User -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-class-1---the-user)
-    - User Class 2 - Python Scraper ------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-class-2---python-scraper)
+    - User Class 2 - Automated System -------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#user-class-2---automated-system)
   - Performance requirement ---------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#performance-requirement)
   - Design constrains -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#design-constrains)
   - Software system attributes -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#software-system-attributes)
