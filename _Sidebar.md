@@ -25,3 +25,6 @@
 *  [ Software system attributes](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#software-system-attributes)
 
 ##  [Prioritization and Release Plan](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan)
+*  [ Prioritization Method](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#prioritization-method)
+*  [ Release Plan](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#release-plan)
+*  [ Appendix](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#appendix)
