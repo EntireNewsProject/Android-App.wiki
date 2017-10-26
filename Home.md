@@ -33,7 +33,7 @@ Team Members:
   - Design constrains -----------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#design-constrains)
   - Software system attributes -------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/3.-Specific-requirements#software-system-attributes)
 
-- Prioritization and Release Plan --------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan)
-  - Prioritization Method -------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#prioritization-method)
-  - Release Plan -----------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#release-plan)
-  - Appendix --------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-Release-Plan#appendix)
+- Prioritization and release plan --------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-release-plan)
+  - Prioritization method -------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-release-plan#prioritization-method)
+  - Release plan -----------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-release-plan#release-plan)
+  - Appendix --------------------------------------> [Link](https://github.com/EntireNewsProject/Android-App/wiki/4.-Prioritization-and-release-plan#appendix)
