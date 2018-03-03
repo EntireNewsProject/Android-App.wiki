@@ -4,7 +4,7 @@ Team Members:
 * Sif (Team Leader) [_[`ThunderRoid`](https://github.com/ThunderRoid)_]
 * Khushal           [[_`khushaljobanputra`_](https://github.com/khushaljobanputra)]
 * Kishan            [[_`Kishanshah147`_](https://github.com/Kishanshah147)]
-* Norman            [[_'studentperson'_](https://github.com/studentperson)]
+* Norman            [[_`studentperson`_](https://github.com/studentperson)]
 * Leng(Former)      [_`leng03`_]
 * Alex(Former)      [[_`07alexander`_](https://github.com/07alexander)]
 
